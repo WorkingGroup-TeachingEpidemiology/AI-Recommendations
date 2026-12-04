@@ -1,6 +1,6 @@
 # Ten recommendations for the use of generative AI in epidemiology teaching
 
-The publication can be found here: [INSERT LINK]
+The preprint can be found here: https://doi.org/10.21203/rs.3.rs-10974790/v1 
 
 ## References
 The following table provides references to grey literature used throughout the publication. We aim to update these references when links break. If you notice any broken links, feel free to reach out to ag18(at)dgepi.de
